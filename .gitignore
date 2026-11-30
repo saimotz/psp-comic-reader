@@ -1,0 +1,27 @@
+# Build artifacts (PSP Homebrew)
+psp_reader/*.o
+psp_reader/*.elf
+psp_reader/*.prx
+psp_reader/PARAM.SFO
+psp_reader/EBOOT.PBP
+
+# Python cache & local config
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+converter/config.ini
+
+# Release packaging & sample user files
+dist/
+*.psphq
+*.pdf
+*.cbz
+*.epub
+*.fb2
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
